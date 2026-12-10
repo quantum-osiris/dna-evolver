@@ -3,3 +3,14 @@ __pycache__/
 .pytest_cache/
 *.swp
 *.tmp
+
+# Gate-0 / SYS-025 secret exclusions
+.env
+.env.*
+!.env.example
+apikey.json
+apikey*.json
+*.pem
+*.key
+*.jks
+*.keystore
